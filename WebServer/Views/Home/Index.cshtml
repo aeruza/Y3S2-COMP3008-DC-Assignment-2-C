@@ -1,0 +1,40 @@
+@{
+    ViewData["Title"] = "Client Dashboard";
+}
+
+<div class="dashboard-container">
+    <!-- Header -->
+    <div class="dashboard-header">
+        <h1 class="h2 mb-2">
+            Client Dashboard
+        </h1>
+    </div>
+
+    <!-- Clients Table -->
+    <div class="card">
+        <div class="table-header">
+            <h5 class="table-title">
+                <i class="fas fa-list me-2"></i>
+                Connected Clients
+            </h5>
+        </div>
+        
+        <div class="table">
+            <table class="table table-striped table-hover mb-0">
+                <thead class="table-light">
+                    <tr>
+                        <th scope="col">IP Address</th>
+                        <th scope="col">Port</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Jobs Completed</th>
+                    </tr>
+                </thead>
+                <tbody id="connections-table"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/site.js"></script>
+}
